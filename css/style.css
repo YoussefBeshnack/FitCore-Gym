@@ -1,0 +1,659 @@
+/* ============ Tags ============  */
+body {
+  margin: 0;
+  padding: 0;
+  font-family:
+    ui-sans-serif, system-ui, "Inter", sans-serif, "Apple Color Emoji",
+    "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  line-height: 1.5;
+}
+
+h1 {
+  font-size: 3.75rem;
+  line-height: 1.25;
+  margin: 0 0 24px;
+}
+
+a,
+span {
+  display: inline-block;
+}
+
+/* ============ General ============  */
+
+.clear-fix {
+  clear: both;
+}
+
+.black-button {
+  background-color: #000;
+  color: #fff;
+  margin-right: 16px;
+  font-family: inherit;
+}
+
+.transparent-button {
+  background-color: transparent;
+  border: 2px solid #d1d5dc;
+  color: #4a5565;
+  font-family: inherit;
+}
+
+.rounded {
+  border-radius: 0.5rem;
+}
+
+.hero,
+.why-choose-us,
+.testimonials,
+.membership-form,
+.footer {
+  padding: 80px 24px;
+}
+
+.container {
+  max-width: 72rem;
+  margin: auto;
+}
+
+/* ============  Hero ============  */
+
+.hero {
+  height: 440px;
+  background-color: #fefefe;
+}
+
+.hero .container .hero__content {
+  width: 50%;
+  float: left;
+}
+.hero .container .hero__content p {
+  color: #4a5565;
+  font-size: 1.25rem;
+  line-height: 1.625;
+  margin-bottom: 32px;
+}
+
+.hero .container .hero__content button {
+  padding: 16px 32px;
+  font-size: 1.125rem;
+  line-height: 1.55556;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+/* image */
+
+.hero .container .hero__image {
+  width: 50%;
+  float: left;
+  text-align: center;
+}
+
+.hero .container .hero__image img {
+  margin-top: 20px;
+  width: 384px;
+  border-radius: 1rem;
+}
+
+/* ============  Why Choose us ============  */
+/* title */
+.why-choose-us .container .title {
+  margin-bottom: 64px;
+  text-align: center;
+}
+
+.why-choose-us .container .title h2 {
+  margin: 0 0 24px;
+  color: #101828;
+  font-weight: 700;
+  font-size: 2.25rem;
+  line-height: 1.11111;
+}
+
+.why-choose-us .container .title p {
+  color: #4a5565;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  max-width: 48rem;
+  margin: auto;
+}
+
+/* cards */
+.why-choose-us .container .benefit-cards {
+  text-align: center;
+  margin-bottom: 64px;
+}
+
+.why-choose-us .container .benefit-cards .card {
+  width: 25.6%;
+  float: left;
+  padding: 32px;
+  border-width: 1px;
+  border-style: solid;
+  border-radius: 1rem;
+}
+
+.why-choose-us .container .benefit-cards .first {
+  background-color: #dbeafe;
+  border-color: #bedbff;
+  height: 267px;
+}
+
+.why-choose-us .container .benefit-cards .middle {
+  background-color: #d0fae5;
+  border-color: #a4f4cf;
+  height: 267px;
+  margin: 0 32px;
+}
+
+.why-choose-us .container .benefit-cards .last {
+  background-color: #f3e8ff;
+  border-color: #e9d4ff;
+  height: 267px;
+  float: right;
+}
+
+.why-choose-us .container .benefit-cards .card .square {
+  background-color: #000;
+  margin: 0 auto 24px;
+  border-radius: 0.75rem;
+  width: 64px;
+  height: 64px;
+  overflow: auto;
+}
+
+.why-choose-us .container .benefit-cards .first .square {
+  background-color: #155dfc;
+}
+
+.why-choose-us .container .benefit-cards .middle .square {
+  background-color: #009966;
+}
+
+.why-choose-us .container .benefit-cards .last .square {
+  background-color: #9810fa;
+}
+
+.why-choose-us .container .benefit-cards .card .square .shape {
+  width: 32px;
+  height: 32px;
+  background-color: #fff;
+  margin: 16px;
+}
+
+.why-choose-us .container .benefit-cards .first .square .shape {
+  border-radius: 0.5rem;
+}
+
+.why-choose-us .container .benefit-cards .middle .square .shape {
+  border-radius: 50%;
+}
+
+.why-choose-us .container .benefit-cards .last .square .shape {
+  border-radius: 0.25rem;
+}
+
+.why-choose-us .container .benefit-cards .card h3 {
+  color: #101828;
+  font-weight: 700;
+  font-size: 1.25rem;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.why-choose-us .container .benefit-cards .card p {
+  color: #364153;
+  font-size: 0.875rem;
+  line-height: 1.625;
+  margin: 0;
+}
+
+/* more benefits */
+.why-choose-us .container .more-benefits img {
+  width: 100%;
+  border-radius: 0.75rem;
+}
+
+.why-choose-us .container .more-benefits .image {
+  width: 47.9%;
+  float: left;
+}
+
+.why-choose-us .container .more-benefits .content {
+  width: 47.9%;
+  float: right;
+}
+
+.why-choose-us .container .more-benefits .content h3 {
+  color: #101828;
+  font-weight: 700;
+  font-size: 1.875rem;
+  margin: 0 0 24px;
+  line-height: 1.2;
+}
+
+.why-choose-us .container .more-benefits .extra-features .feature {
+  padding-left: 24px;
+  border-left: 4px solid #000;
+  margin-bottom: 16px;
+}
+
+.why-choose-us .container .more-benefits .extra-features .last {
+  margin-bottom: 0;
+}
+
+.why-choose-us .container .more-benefits .extra-features .feature h4 {
+  color: #101828;
+  font-weight: 600;
+  font-size: 1.25rem;
+  line-height: 1.4;
+  margin: 0 0 8px;
+}
+
+.why-choose-us .container .more-benefits .extra-features .feature p {
+  color: #101828;
+  margin: 0;
+}
+
+/* ============ Testimonials ============ */
+
+.testimonials {
+  background-color: #f9fafb;
+}
+
+/* titles */
+
+.testimonials .container .title {
+  margin: 0 0 64px;
+  text-align: center;
+}
+
+.testimonials .container .title h2 {
+  margin: 0 0 24px;
+  color: #101828;
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.11111;
+}
+
+.testimonials .container .title p {
+  color: #4a5565;
+  margin: 0;
+  line-height: 1.4;
+  font-size: 1.25rem;
+}
+
+/* review */
+
+.testimonials .container .reviews {
+  margin: 0 0 64px;
+}
+
+.testimonials .container .reviews .card {
+  margin: 0;
+  padding: 32px;
+  width: 25.6%;
+  border-style: solid;
+  border-width: 1px;
+  border-radius: 0.75rem;
+  float: left;
+}
+
+.testimonials .container .reviews .first {
+  background-color: #eff6ff;
+  border-color: #bedbff;
+}
+
+.testimonials .container .reviews .middle {
+  background-color: #ecfdf5;
+  border-color: #a4f4cf;
+  margin: 0 32px;
+}
+
+.testimonials .container .reviews .last {
+  background-color: #faf5ff;
+  border-color: #e9d4ff;
+  float: right;
+}
+
+.testimonials .container .reviews .card .card-header {
+  margin: 0 0 24px;
+}
+
+.testimonials .container .reviews .card .card-header .author-image {
+  float: left;
+  width: 64px;
+  margin: 0 16px 0 0;
+}
+
+.testimonials .container .reviews .card .card-header .author-image img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.testimonials .container .reviews .card .card-header .author-info {
+  float: left;
+}
+
+.testimonials .container .reviews .card .card-header .author-info h3 {
+  margin: 0;
+  color: #101828;
+  font-weight: 700;
+  font-size: 1.125rem;
+  line-height: 1.55556;
+}
+
+.testimonials .container .reviews .card .card-header .author-info p {
+  margin: 0;
+  color: #4a5565;
+}
+
+.testimonials .container .reviews .card .card-body blockquote {
+  margin: 0;
+}
+
+.testimonials .container .reviews .card .card-body p {
+  color: #364153;
+  margin: 0;
+  line-height: 1.625;
+}
+
+/* statistics */
+.testimonials .container .statistics {
+  padding: 48px;
+  text-align: center;
+  background-color: #f1f5f9;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+}
+
+.testimonials .container .statistics .info {
+  width: 22.7%;
+  float: left;
+}
+
+.testimonials .container .statistics .second {
+  margin-left: 32px;
+  margin-right: 32px;
+}
+
+.testimonials .container .statistics .third {
+  margin-right: 32px;
+}
+
+.testimonials .container .statistics .last {
+  float: right;
+}
+
+.testimonials .container .statistics .info .heavy-text {
+  margin-bottom: 8px;
+  font-weight: 700;
+  font-size: 2.25rem;
+  line-height: 1.11111;
+}
+
+.testimonials .container .statistics .info .light-text {
+  color: #4a5565;
+}
+
+/* ============ Membership Form ============ */
+.membership-form .container {
+  max-width: 56rem;
+  margin: auto;
+}
+
+/* title */
+.membership-form .container .title {
+  margin: 0 0 48px;
+  text-align: center;
+}
+
+.membership-form .container .title h2 {
+  margin: 0 0 24px;
+  color: #101828;
+  font-size: 2.25rem;
+  font-weight: 700;
+  line-height: 1.11111;
+}
+
+.membership-form .container .title p {
+  color: #4a5565;
+  margin: auto;
+  line-height: 1.4;
+  font-size: 1.25rem;
+  max-width: 42rem;
+}
+
+/* form */
+.membership-form .container form {
+  padding: 48px;
+  background-color: #f9fafb;
+  border-radius: 1rem;
+}
+
+.membership-form .container form .form-group {
+  margin: 0 0 24px;
+  width: 100%;
+}
+
+.membership-form .container form .form-group .first-name {
+  float: left;
+  margin: 0 24px 0 0;
+  width: 48.5%;
+}
+
+.membership-form .container form .form-group .last-name {
+  float: left;
+  width: 48.5%;
+}
+
+.membership-form .container form label {
+  display: block;
+  color: #364153;
+  font-weight: 500;
+  font-size: 1.125rem;
+  margin: 0 0 12px;
+  line-height: 1.55556;
+}
+
+.membership-form .container form .email,
+.membership-form .container form .phone,
+.membership-form .container form .membership,
+.membership-form .container form .fitness-goals,
+.membership-form .container form button {
+  margin: 0 0 24px;
+}
+
+.membership-form .container form input,
+.membership-form .container form select,
+.membership-form .container form textarea {
+  background-color: #f9fafb;
+  display: block;
+  font-size: 1.125rem;
+  padding: 16px 24px;
+  border: 1px solid #d1d5dc;
+  border-radius: 0.5rem;
+  width: 93.75%;
+  line-height: 1.55556;
+  font-family: inherit;
+}
+
+.membership-form .container form select {
+  width: 100%;
+}
+
+.membership-form .container form .form-group .first-name input,
+.membership-form .container form .form-group .last-name input {
+  width: 87.28530928%;
+}
+
+.membership-form .container form textarea {
+  resize: none;
+  height: 96px;
+}
+
+.membership-form .container form button {
+  display: block;
+  width: 100%;
+  padding: 16px 32px;
+  background-color: #000;
+  color: #fff;
+  font-weight: 500;
+  font-size: 1.25rem;
+  border-radius: 0.5rem;
+  line-height: 1.4;
+  border: 0;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.membership-form .container form p {
+  color: #4a5565;
+  text-align: center;
+  font-size: 0.875rem;
+  line-height: 1.42857;
+  margin: 0;
+}
+
+/* ============ Footer ============ */
+.footer {
+  background-color: #101828;
+}
+
+.footer .container .content {
+  margin: 0 0 48px;
+}
+
+/* footer info*/
+.footer .container .content .footer-info {
+  float: left;
+  width: 50%;
+}
+
+.footer .container .content .footer-info h3 {
+  color: #fff;
+  font-weight: 700;
+  font-size: 1.875rem;
+  margin: 0 0 16px;
+  line-height: 1.2;
+}
+
+.footer .container .content .footer-info p {
+  margin: 0 0 24px;
+  line-height: 1.625;
+  color: #99a1af;
+  font-size: 1.125rem;
+}
+
+.footer .container .content .footer-info ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.footer .container .content .footer-info li {
+  display: inline-block;
+  margin: 0 24px 0 0;
+}
+
+.footer .container .content .footer-info a {
+  text-decoration: none;
+  color: #99a1af;
+}
+
+/* quick links*/
+.footer .container .content .quick-links {
+  float: left;
+  margin: 0 32px;
+  width: 22.222223%;
+}
+
+.footer .container .content .quick-links h4 {
+  margin: 0 0 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.footer .container .content .quick-links ul {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.footer .container .content .quick-links li {
+  margin: 0 0 12px;
+}
+
+.footer .container .content .quick-links a {
+  text-decoration: none;
+  color: #99a1af;
+}
+
+/* contact info*/
+.footer .container .content .contact-info {
+  float: left;
+  width: 22.222223%;
+}
+
+.footer .container .content .contact-info h4 {
+  margin: 0 0 16px;
+  font-weight: 600;
+  line-height: 1.4;
+  font-size: 1.25rem;
+  color: #fff;
+}
+
+.footer .container .content .contact-info .info {
+  margin: 0 0 12px;
+}
+
+.footer .container .content .contact-info .last {
+  margin: 0;
+}
+
+.footer .container .content .contact-info .info .heavy-text {
+  margin: 0 0 4px;
+  color: #fff;
+  font-weight: 500;
+}
+
+.footer .container .content .contact-info .info .light-text {
+  color: #99a1af;
+}
+
+.footer .container .content .contact-info .info .light-text a {
+  text-decoration: none;
+  color: #99a1af;
+}
+
+/* copyright */
+.footer .container .copyright {
+  padding: 32px 0 0 0;
+  border-top: 1px solid #364153;
+}
+
+.footer .container .copyright p {
+  float: left;
+  color: #6a7282;
+  font-size: 0.875rem;
+  line-height: 1.42857;
+  margin: 0;
+}
+
+.footer .container .copyright .links {
+  float: right;
+}
+.footer .container .copyright .links a {
+  text-decoration: none;
+  color: #6a7282;
+  font-size: 0.875rem;
+  line-height: 1.42857;
+  margin: 0 24px 0 0;
+}
+
+.footer .container .copyright .links a.last {
+  margin: 0;
+}
